@@ -109,9 +109,13 @@ project changes. Keep entries terse and dated where it helps.
   favicon or bytt.no "Kundefavoritt" award badge on any page (image files
   deleted; reise hero renamed `assets/hero-reise.png`). The top header (USP
   row) was then removed entirely — markup, CSS, mobile scroll-hide JS and the
-  `usp-*.png` icons. Pages now start with the progress bar / landing. Legal text now names only
-  Meisel AS; the marketing recipient is referred to as "vår
-  samarbeidspartner". Contact lines point to `vian@meisel.no`. The **operator
+  `usp-*.png` icons. Pages now start with the progress bar / landing. Contact lines point to `vian@meisel.no`.
+  **Legal text (2026-12):** Meisel AS runs the giveaway *on behalf of* Talkmore
+  AS (org.nr. 876 839 342) and Tryggsam i Sverige AB (org.nr. 556920-4091,
+  Swedish). Both call consenting leads **separately, each on its own behalf**
+  and each is an independent controller. Named in the consent checkbox, the
+  landing legal line, rules and privacy modals only — marketing copy stays
+  unbranded. The **operator
   quiz option "Talkmore" is intentionally kept** (factual answer; drives
   reise's `PIXEL_EXCLUDED_OPERATOR`). Don't reintroduce the name in copy.
 
